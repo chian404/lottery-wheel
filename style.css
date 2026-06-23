@@ -1,0 +1,127 @@
+body {
+    font-family: 'Tahoma', 'Arial', sans-serif;
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin: 0;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+    color: #f1c40f;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+#status {
+    display: flex;
+    justify-content: space-between;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+#timer {
+    color: #2ecc71;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+#participantCount {
+    color: #3498db;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+#wheelCanvas {
+    background: #2c3e50;
+    border-radius: 50%;
+    margin: 20px auto;
+    display: block;
+    border: 5px solid #f1c40f;
+    box-shadow: 0 0 30px rgba(241, 196, 15, 0.3);
+}
+
+#controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#spinBtn {
+    background: linear-gradient(135deg, #f39c12, #e67e22);
+    color: white;
+}
+
+#spinBtn:hover:not(:disabled) {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(243, 156, 18, 0.5);
+}
+
+#spinBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#resetBtn {
+    background: #7f8c8d;
+    color: white;
+}
+
+#resetBtn:hover {
+    background: #95a5a6;
+}
+
+#result {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 15px;
+    border-radius: 10px;
+    margin: 20px 0;
+    min-height: 60px;
+}
+
+#eliminated {
+    color: #e74c3c;
+    font-size: 14px;
+}
+
+#winner {
+    color: #f1c40f;
+    font-size: 24px;
+    font-weight: bold;
+    animation: winnerAnimation 1s ease-in-out;
+}
+
+#winnerName {
+    color: #e74c3c;
+    font-size: 28px;
+}
+
+@keyframes winnerAnimation {
+    0% { transform: scale(0); opacity: 0; }
+    50% { transform: scale(1.5); opacity: 1; }
+    100% { transform: scale(1); }
+}
