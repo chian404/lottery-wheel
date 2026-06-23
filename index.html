@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>گروه نرم‌الکتریکی - قرعه‌کشی</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎡 گروه نرم‌الکتریکی</h1>
+        
+        <div id="status">
+            <div id="timer">⏳ زمان باقی‌مانده: 00:00</div>
+            <div id="participantCount">👥 شرکت‌کنندگان: 0 نفر</div>
+        </div>
+        
+        <canvas id="wheelCanvas" width="400" height="400"></canvas>
+        
+        <div id="controls">
+            <button id="spinBtn" onclick="spinWheel()">🔄 چرخاندن</button>
+            <button id="resetBtn" onclick="resetWheel()">🔄 بازنشانی</button>
+        </div>
+        
+        <div id="result">
+            <div id="eliminated">❌ خارج‌شدگان: </div>
+            <div id="winner" style="display:none;">🎇 برنده: <span id="winnerName"></span> 🎇</div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
